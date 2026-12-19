@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/tech-banner.jpg" alt="NYRA — The Tech" width="100%"></p>
+
 <p align="center"><img src="assets/avatar.png" width="120" alt="NYRA"></p>
 
 # NYRA
