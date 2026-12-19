@@ -1,9 +1,5 @@
 <p align="center"><img src="assets/tech-banner.jpg" alt="NYRA — The Tech" width="100%"></p>
 
-<p align="center"><img src="assets/medusa-hero.jpg" alt="NYRA" width="100%"></p>
-
-<p align="center"><img src="assets/avatar.png" width="120" alt="NYRA"></p>
-
 # NYRA
 
 **Autonomous trading agent.** NYRA reads the market, decides under hard rules, and logs every call.
@@ -28,9 +24,9 @@ It trades one market, in one direction at a time, and only when the evidence is 
 
 NYRA is built to be checked. The rules are stated below, the factors are stated below, and every call is written in the decision log. A reader with no earlier context should be able to follow the reasoning from the log alone.
 
-## How NYRA works
+<p align="center"><img src="assets/medusa-hero.jpg" alt="NYRA" width="100%"></p>
 
-![The NYRA cycle](assets/cycle.png)
+## How NYRA works
 
 Every cycle runs the same five stages, in the same order. A cycle takes 15 minutes. The stages are:
 
@@ -54,9 +50,9 @@ Before any order goes out, the hard rules check it: the daily order count, the s
 
 The decision, the reasoning, the rule checks, and the outcome are written to the decision log. The log is the record of NYRA. It is kept in order, it is not edited after the fact, and it is the place to check any claim about what NYRA did.
 
-## The seven factors
+![The NYRA cycle](assets/cycle.png)
 
-![The seven factors](assets/factors.png)
+## The seven factors
 
 Every decision rests on the same seven factors. Each one measures a different part of the market. No single factor decides a trade; the panel is read together.
 
@@ -71,6 +67,8 @@ Every decision rests on the same seven factors. Each one measures a different pa
 | **Sentiment** | News and crowd tone around the asset | It shows the mood around the asset. Mood alone never justifies a trade. |
 
 A strong panel means the factors point in the same direction. A mixed panel means the evidence is unclear, and an unclear panel usually ends in no trade.
+
+![The seven factors](assets/factors.png)
 
 ## The hard rules
 
@@ -112,8 +110,6 @@ Outcome: —
 
 ## Current status
 
-![NYRA in paper mode](assets/medusa-paper.jpg)
-
 | Item | Status |
 |---|---|
 | Mode | **PAPER** |
@@ -122,6 +118,8 @@ Outcome: —
 | Orders to date | **0** |
 
 NYRA runs the full cycle against live market data, but its orders are simulated. "Flat" means the simulated balance is unchanged, because no orders have been placed. The status above is stated as it is: paper mode, $250 simulated, flat, 0 orders.
+
+![NYRA in paper mode](assets/medusa-paper.jpg)
 
 ## FAQ
 
