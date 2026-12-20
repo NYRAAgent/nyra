@@ -15,16 +15,17 @@
 ## Contents
 
 1. [Overview](#overview)
-2. [System architecture](#system-architecture)
-3. [The cycle in depth](#the-cycle-in-depth)
-4. [The seven factors](#the-seven-factors)
-5. [Strategy](#strategy)
-6. [Risk framework](#risk-framework)
-7. [Governance](#governance)
-8. [The decision log](#the-decision-log)
-9. [Metrics and current status](#metrics-and-current-status)
-10. [FAQ](#faq)
-11. [Glossary](#glossary)
+2. [The gateway](#the-gateway)
+3. [System architecture](#system-architecture)
+4. [The cycle in depth](#the-cycle-in-depth)
+5. [The seven factors](#the-seven-factors)
+6. [Strategy](#strategy)
+7. [Risk framework](#risk-framework)
+8. [Governance](#governance)
+9. [The decision log](#the-decision-log)
+10. [Metrics and current status](#metrics-and-current-status)
+11. [FAQ](#faq)
+12. [Glossary](#glossary)
 
 ## Overview
 
@@ -39,6 +40,12 @@ This document is written for a serious reader. It explains the cycle stage by st
 Three ideas run through everything that follows. First, a decision is only as good as the reading behind it, so the reading is made explicit. Second, no single factor decides alone, so a strong reading in one place never cancels a cautionary reading somewhere else without being weighed against it. Third, restraint is part of the method, not a pause in it: standing aside is a decision, it is logged as a decision, and it is counted as discipline rather than as inactivity.
 
 <p align="center"><img src="assets/medusa-hero.jpg" alt="NYRA" width="100%"></p>
+
+## The gateway
+
+The console is the public door into the system. It serves the live state, shows the reading, applies the gates, and answers from the record. One view for every visitor, and no wallet is needed to read it.
+
+<p align="center"><img src="assets/gateway-nyra.png" alt="The NYRA gateway: three doors, one console, the engine" width="100%"></p>
 
 ## System architecture
 
