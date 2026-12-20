@@ -66,9 +66,55 @@ The tiers are bonus tiers, not hard locks. `unstake()` is always available, retu
 
 Until a split summing to 100% is applied, `allocate()` reverts and no funds move. That is deliberate: the contract ships with no invented numbers.
 
+## Governance contract: NyraGovernance.sol
+
+**Status: DRAFT FOR REVIEW. NOT DEPLOYED. NOT AUDITED. No contract address exists.**
+
+Staged alongside the distribution contract is `NyraGovernance.sol`, the on-chain form of the published governance process: proposals, discussion, snapshot, vote, timelock, execution. It holds no funds and moves no money. What it moves is decisions, and its executions are calls into the protocol's own contracts, NyraDistribution above all.
+
+### How a proposal runs
+
+1. **Creation.** A holder whose current balance meets the minimum creates a proposal: either an action (a target contract plus the exact call data) or a risk-tightening (new hard limits). The hash of the full proposal text is stored with it, so the public log ties every vote to an exact text.
+2. **Discussion.** The proposal sits in a discussion window. Its length is a governance parameter enforced inside the published 3–5 day range.
+3. **Snapshot.** When discussion closes, the publisher commits the snapshot as a merkle root, the same construction as the distribution rounds. A holder's weight is their token balance at the snapshot plus any staking bonus earned under the tier rules, folded with any delegation in force at the snapshot. Publishing the root freezes it: tokens bought afterwards are not in the tree and carry no vote in that proposal.
+4. **Voting.** Holders vote for or against by presenting their snapshot weight and a merkle proof. Voting costs no tokens: nothing is transferred, locked or spent, and the proof ties each vote to exactly the weight the snapshot recorded, so weight can neither be inflated nor borrowed after the fact. One vote per holder per proposal.
+5. **Outcome.** An action proposal passes with quorum and more weight for than against. A risk-tightening proposal passes only with quorum **and** the supermajority share of the weight cast.
+6. **Timelock and execution.** An approved proposal is queued, waits out the timelock (a parameter enforced inside the published 48–72 hour range), and then executes through the governance address: the multisig step of the published model. An action executes its call with zero ETH attached, and only to a contract on the allowlist seeded at deployment. A split change voted here still passes through NyraDistribution's own timelock and supermajority flag on that side; the two contracts layer, they do not shortcut each other.
+
+### Why the snapshot is a merkle root, stated plainly
+
+The token interface this draft is written against exposes `balanceOf` only for the present moment; there is no checkpoint or historical-balance API to read a past balance from. Rather than assume one, the governance contract uses the same snapshot construction as the distribution contract: weights are computed at the snapshot from public inputs (balances, the distribution contract's public `bonusWeightAt` rule, and this contract's public delegation registry) and committed as a root. Every input is public, so anyone can recompute the tree and challenge a wrong root before voting opens. If the token later ships a snapshot API, the root can be replaced by direct reads without changing the process around it.
+
+### Delegation
+
+Delegation is an on-chain registry in the governance contract: `delegate()` and `revokeDelegation()`, revocable at any time, every change an event with its block number. A delegation counts for a proposal if it is in force when that proposal's snapshot is taken; delegating or revoking after a snapshot changes nothing for that proposal and takes effect from the next snapshot onward.
+
+### The immutable protections, as code
+
+| Published rule | In this contract |
+| --- | --- |
+| The kill switch always exists and is always armed | `killSwitchArmed` is a public constant, `true`. There is no setter, vote or proposal kind that can change it. The operational switch stays with the agent and the operator; governance can never vote it away |
+| Risk limits are never loosened by a vote | The limits live in `riskLimits` and move only through a `KIND_TIGHTEN_RISK` proposal. The tightening test (both limits at or below current, at least one strictly below, neither zero) runs at proposal creation **and again at execution**, so a change that would loosen anything at execution time reverts |
+| Tightening requires a supermajority | Risk proposals cannot even be created until the supermajority parameter is set, and they pass only if the for-weight reaches that share of the weight cast, on top of quorum |
+| No proposal can send funds to a private address | The contract holds no funds and has no payable function. Execution calls carry zero ETH and can only reach allowlisted protocol contracts, seeded at deployment and listed publicly in `allowlisted` |
+| Snapshot before every vote; buying after it counts for nothing | Each proposal gets its own root, published after its discussion closes. An address not in the root cannot vote in that proposal |
+| Voting costs no tokens; a minimum balance applies | `castVote` transfers nothing. `minHolding` gates proposal creation (checked against the live balance) and snapshot membership |
+| Discussion 3–5 days; timelock 48–72 hours | Both are parameters with the published ranges enforced as constants in code; a value outside the range cannot be set |
+| Execution at first through a multisig, later automatically by contract | The governance identity is a single address at deployment, intended to be replaced by a multisig through `setGovernance`; it queues and executes approved proposals |
+| The log is always public | Every step (creation, snapshot, each vote, finalization, queueing, execution, delegation, parameter change) emits an event |
+
+### Parameters governance must set before the governance process opens
+
+- The minimum holding, the quorum, and the supermajority threshold. Until the minimum and the quorum are set, no proposal can be created; until the supermajority is set, no risk proposal can be created.
+- The voting window length (the published model leaves it open).
+- The $NYRA token and NyraDistribution addresses, if not set at deployment.
+- The staking multipliers are **not** parameters of this contract: they are the bonus tiers in NyraDistribution, set there by governance through its timelock before staking opens. This contract only reads the resulting bonus through `stakingBonusOf`.
+
+Supplied at deployment instead: the governance and publisher addresses, the timelock and discussion lengths inside their published ranges, the agent's initial hard risk limits (taken from her published rules; the code hardcodes none), and the initial execution allowlist.
+
 ## What this contract does not do
 
 - It is not the $NYRA token and contains no token logic beyond holding stakes and reading balances through a minimal interface.
-- It runs no voting. Voting happens in the governance process, costs no tokens, and its outcomes reach this contract through the governance role behind the timelock.
+- It runs no voting itself. Voting is specified in `NyraGovernance.sol`, staged in this folder: it costs no tokens, and its outcomes reach this contract through the governance role behind this contract's own timelock.
 - It does not trade. The agent trades under her own hard rules; this contract only receives and distributes money.
 - It makes no promise of returns. Holders participate in the decisions and share the results of the agent, whatever those results are.
