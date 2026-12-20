@@ -355,6 +355,15 @@ Every decision of the agent is recorded and public. The fees, the profits, and t
 
 If the agent closes a period at a loss, there are no profits to distribute in that period. The record shows the loss, and the distribution is zero. NYRA is not a guaranteed income, and a period with nothing to share is part of the design, stated in advance.
 
+## Roadmap
+
+Four phases. No phase skipped.
+
+1. **Preview.** The agent runs in preview mode, every call logged. This is where she is now.
+2. **Live.** The first update, the day after launch: live trading begins with $300 in real capital on December 22, 2026.
+3. **Governance.** Token holders vote on fees, splits and staking parameters. Governance activates after the token is organized, as a later update.
+4. **Growth.** Capital grows only after the agent proves it follows its rules.
+
 ## The decision log
 
 The decision log is the record of every cycle, and it is the way NYRA is held to account. It is not a summary, and it is not a highlight reel. It is a cycle-by-cycle account of what she read, what she decided, why she decided it, whether the rules allowed it, and what happened as a result. A reader who wants to know whether NYRA did what this document says she does should start here.
