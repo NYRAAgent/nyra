@@ -9,8 +9,8 @@
 //   node status-card.js
 
 const status = {
-  mode: "PAPER",
-  balance: 250.0,
+  mode: "PREVIEW",
+  balance: 300.0,
   position: "FLAT",
   ordersToday: 0,
   dailyCap: 12,
@@ -34,9 +34,9 @@ function renderStatusCard(status) {
     `Max order:    ${formatMoney(status.maxOrder)}`,
     `Kill switch:  ${status.killSwitch}`,
     `Engine:       ${status.engine}`,
-    "-------------------------",
-    "Paper mode: orders are simulated.",
+    "Preview: full cycle on live data, no real capital yet. Live execution begins Tuesday, December 22, with $300 in real capital.",
   ];
+
   return lines.join("\n");
 }
 
