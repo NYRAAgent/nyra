@@ -44,7 +44,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 ### Read
 
-**What happens.** NYRA takes a fresh reading of the market as it stands at the start of the cycle. She gathers the current picture across all seven factors — direction, pressure, shape, resting interest, the gap between near and later prices, the cost of holding a side, and the prevailing mood — and she notes where the picture is clear and where it is not.
+**What happens.** NYRA takes a fresh reading of the market as it stands at the start of the cycle. She gathers the current picture across all seven factors — direction, pressure, shape, resting interest, the gap between spot and derivatives prices, the cost of holding a side, and the prevailing mood — and she notes where the picture is clear and where it is not.
 
 **What enters.** The market as it stands now, in its current state.
 
@@ -76,7 +76,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 ### Log
 
-**What happens.** The cycle is written down: the reading, the scores, the decision, the reason, the checks, and the result. This happens for every cycle, including cycles that end in no action and cycles where the reading was incomplete. The log is the record a reader uses to check NYRA after the fact, and it is written at the time, not reconstructed later.
+**What happens.** The cycle is written down: the reading, the scores, the decision, the reason, the checks, and the outcome. This happens for every cycle, including cycles that end in no action and cycles where the reading was incomplete. The log is the record a reader uses to check NYRA after the fact, and it is written at the time, not reconstructed later.
 
 **What enters.** Everything the cycle produced: the reading, the scores, the decision, the reason, and the result of enforcement.
 
@@ -88,15 +88,15 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 NYRA reads the market through seven factors. Each one measures a different part of the market picture, and each one is scored on its own before the decision is made. No factor is a prediction by itself. Each one is a reading of what is happening now, with limits on what it can say about what happens next.
 
-| Factor | What it watches |
-| ------ | --------------- |
-| Momentum | Direction and persistence of price movement |
-| Flow | Whether buying or selling pressure is dominating |
-| Structure | Market shape: highs, lows, ranges and breaks |
-| Book | Depth and balance of resting orders |
-| Basis | The gap between near and later prices |
-| Funding | The cost of holding a side |
-| Sentiment | The prevailing mood |
+| Factor | What it measures | Why it matters |
+| ------ | ---------------- | -------------- |
+| Momentum | Direction and speed of price over the working window | It shows whether a move has follow-through, or is already fading. |
+| Flow | Aggressive buying vs. selling, trade by trade | It shows who is actually pushing price now: buyers or sellers. |
+| Structure | Support, resistance, ranges and breaks | It shows where price sits inside its own map, and where that map breaks. |
+| Book | Bids and offers waiting in the order book | It shows where liquidity is stacked, and where it is thin. |
+| Basis | Spot vs. derivatives price gap | It shows whether leveraged positioning is stretched. |
+| Funding | Perpetual funding rates | It shows which side is paying to stay in. Crowding shows here first. |
+| Sentiment | News and crowd tone around the asset | It shows the mood around the asset. Mood alone never justifies a trade. |
 
 No single factor decides alone. A strong reading in one factor does not, by itself, justify a trade, and a weak reading in one factor does not, by itself, forbid one. The decision is made from the whole picture, and the picture is often mixed. Factors can and do contradict each other: momentum can be strong while the book is thin, flow can favour one direction while structure favours none, sentiment can be buoyant while funding says the crowded side is paying heavily to stay there.
 
@@ -162,7 +162,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 ### Basis
 
-**What it measures.** Basis measures the gap between the price for near settlement and the price for a later-dated contract in the same market — how far apart the two prices sit, and whether that gap is steady or stretching.
+**What it measures.** Basis measures the gap between the spot price and the price in derivatives for the same market — how far apart the two prices sit, and whether that gap is steady or stretching.
 
 **A strong reading looks like** a gap that is narrow and settled, suggesting the two prices are in agreement about where value sits.
 
@@ -190,7 +190,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 ### Sentiment
 
-**What it measures.** Sentiment measures the prevailing mood: whether the tone around the market is buoyant or fearful, confident or cautious, and whether that mood is broad or confined to a few loud voices.
+**What it measures.** Sentiment measures the prevailing mood — the tone of news and of the crowd around the asset — whether that mood is buoyant or fearful, confident or cautious, and whether it is broad or confined to a few loud voices.
 
 **A strong reading looks like** a mood that is steady and broad, in step with what price and structure are already showing.
 
@@ -258,12 +258,12 @@ That is a claim about discipline, not about returns. It is not a promise that pa
 
 The hard rules are a system, not a list of suggestions. They apply before every order, they apply to every cycle in the same way, and they cannot be set aside because a trade looks good. Each rule protects against a different kind of failure, and together they are what keep a single cycle, a single judgement, or a single bad stretch from doing damage beyond what the method can absorb.
 
-| Rule | Limit |
-| ---- | ----- |
-| Max orders | 12 orders/day |
-| Max size | $80/order |
-| Kill switch | Always armed |
-| Mode | Paper |
+| Rule | What it means in plain terms |
+| ---- | ---------------------------- |
+| Maximum 12 orders per day | NYRA may place at most 12 orders in a day. When it reaches 12, it places no more orders that day. |
+| Maximum $80 per order | No single order may be larger than $80. A larger order is not split into smaller ones to get around the limit. |
+| Kill switch always armed | The kill switch is always ready. When it is on, NYRA places no orders at all. |
+| Paper mode | NYRA runs in paper mode. Orders are simulated, and no real money moves. |
 
 ### Max 12 orders per day
 
@@ -303,7 +303,7 @@ Each entry is built from the same fields, in the same order, so entries can be r
 - **Decision.** One of the three outcomes: enter long, enter short, or stand aside. The decision is stated plainly, with no hedging language that would let it be read two ways.
 - **Reason.** Why the decision was reached, in terms of the factor readings. The reason names the readings that mattered — including the readings that argued against the decision — so the weighing can be seen.
 - **Rule checks.** Whether each hard rule was satisfied for this cycle: the daily order limit, the size limit, the kill switch, and the mode. A failed check is named here, and it is the reason the entry is a no-trade.
-- **Result.** What happened: a position taken, within the limits, or flat — no position taken.
+- **Outcome.** What happened after the decision, when it is known: a position taken, within the limits, or flat — no position taken.
 
 ### Why every cycle is logged, including no-trades
 
@@ -315,7 +315,7 @@ Incomplete readings are logged too, for the same reason. A cycle that could not 
 
 ### How a reader can audit a decision after the fact
 
-Auditing a decision means checking it against the entry itself, not against hindsight. Take an entry and work through it in order: read the factor scores and ask whether the reason follows from them; check whether the readings that argued against the decision are named; check the rule checks and ask whether a failed check is honestly recorded as a no-trade; check the result and ask whether it matches the decision stated.
+Auditing a decision means checking it against the entry itself, not against hindsight. Take an entry and work through it in order: read the factor scores and ask whether the reason follows from them; check whether the readings that argued against the decision are named; check the rule checks and ask whether a failed check is honestly recorded as a no-trade; check the outcome and ask whether it matches the decision stated.
 
 Then check the entry against its neighbours. Does the same kind of picture produce the same kind of decision in other cycles? Do no-trades cluster where the market was disordered, and do trades cluster where the picture was clear? Is there any entry whose decision cannot be explained by its own scores and reason? If there is, that is the entry to ask about. If there is not, the record is doing what it is meant to do: showing, cycle by cycle, that the decisions follow from the readings and the rules.
 
@@ -326,16 +326,16 @@ The standard is strict on purpose. A decision that cannot be explained from its 
 The block below is a format example. It shows the format of an entry, not a live result. It is included so a reader knows exactly what to expect from an entry, field by field, before reading the record itself.
 
 ```
-#4821  2026-12-19 06:15 UTC — ETH-PERP
-Price $3,112.40
-Momentum: -1  Flow: -2  Structure: -1  Book: 0  Basis: -1  Funding: -2  Sentiment: -1
+#4821 2026-12-19 06:15 UTC — ETH-PERP
+Price: $3,112.40
+Momentum: -1 | Flow: -2 | Structure: -1 | Book: 0 | Basis: 0 | Funding: +1 | Sentiment: -1
 Decision: NO_TRADE
-Reason: Weak momentum, negative flow and funding, no structure to trade against.
-Rules: 12 orders/day limit OK · $80/order limit OK · Kill switch armed · Paper mode
-Result: Flat — no position taken.
+Reason: Weak momentum, negative flow, price below range support. No setup.
+Rules: 0/12 orders today, size $0, kill switch armed.
+Outcome: —
 ```
 
-Read this example as NYRA reads her own entries: the scores are weak across the board, the reason names the readings that mattered, the rule checks are all satisfied, and the decision is still to stand aside — because a picture this weak does not support a trade, even when nothing in the rules forbids one. That is the method in miniature.
+Read this example as NYRA reads her own entries: most of the scores are weak, flow is the weakest, and funding is the one reading that leans the other way. The reason names the readings that mattered — weak momentum, negative flow, price below range support — and the rule checks show no orders used that day and no size taken. The decision is still to stand aside, because a picture this weak does not support a trade, even when nothing in the rules forbids one. That is the method in miniature.
 
 ## Metrics and current status
 
@@ -369,23 +369,23 @@ Until that record exists, there is nothing to graduate from paper, and nothing t
 
 ## FAQ
 
-**Is NYRA trading real money?**
-No. NYRA is in paper mode. All orders are simulated until the paper record justifies otherwise.
+**Does NYRA trade every cycle?**
+No. A cycle ends in a trade only when the factor panel is clear enough and every hard rule passes. Most cycles end in no trade.
 
-**Why does NYRA sometimes do nothing?**
-Because the rules say so. When the factors do not line up, the honest answer is NO TRADE. A no-trade is a decision, not a failure.
+**What does a no-trade day mean?**
+It means NYRA read the market, scored it, and found no setup that met its rules. That is normal, and it is logged like any other decision.
 
-**What does NYRA trade?**
-One market. One direction at a time. NYRA does not chase every move.
+**Can NYRA change its own rules?**
+No. The hard rules are fixed. A decision that breaks a rule is not made, and a rule is not bent for a single trade.
 
-**Why only 12 orders a day?**
-To prevent overtrading. A disciplined agent waits. The cap forces patience.
+**What does "flat" mean?**
+It means the simulated balance has not moved. With 0 orders placed, there is nothing to gain or lose yet.
 
-**Why is the balance $250?**
-It is the starting balance for paper trading. It is not a promise of returns.
+**Is NYRA trading with real money?**
+No. NYRA is in paper mode. Orders are simulated, and no real money moves.
 
-**What does "the log is the truth" mean?**
-It means if a decision is not logged, it did not happen. The decision log is the only source of truth for what NYRA did, and why.
+**How can I check a decision?**
+Read its entry in the decision log. The entry gives the time, the price, the seven scores, the decision, the reason, and the rule checks.
 
 ### Deeper questions
 
@@ -413,7 +413,7 @@ No. This document describes a method, not an outcome. It promises discipline, lo
 ## Glossary
 
 - **Cycle** — One complete pass through the five stages: Read, Score, Decide, Enforce, Log. A cycle repeats every 15 minutes, and every cycle ends in one decision.
-- **Decision log** — The written record of every cycle: the reading, the scores, the decision, the reason, the rule checks, and the result. If a decision is not in the log, it did not happen.
+- **Decision log** — The written record of every cycle: the reading, the scores, the decision, the reason, the rule checks, and the outcome. If a decision is not in the log, it did not happen.
 - **Factor** — One of the seven separate readings NYRA takes of the market: Momentum, Flow, Structure, Book, Basis, Funding, or Sentiment. No factor decides alone.
 - **Flat** — Holding no position, in either direction. Flat means no exposure, and the next cycle starts from a clean slate.
 - **Gate** — A hard rule that a proposed trade must pass before it can be placed. A trade that fails any gate is a no-trade.
