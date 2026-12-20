@@ -1,0 +1,36 @@
+# SAMPLE — format example only. Not live records.
+# Each entry follows the decision-log format documented in the README:
+# cycle id, timestamp, market, price, the seven factor scores, decision,
+# reason, rules line, and outcome. Entries are separated by a blank line.
+
+#4822 2026-12-19 06:30 UTC — ETH-PERP
+Price: $3,118.75
+Momentum: +1 | Flow: -1 | Structure: +1 | Book: 0 | Basis: -1 | Funding: +1 | Sentiment: 0
+Decision: NO_TRADE
+Reason: Mixed factors, no clear direction. No setup.
+Rules: 0/12 orders today, size $0, kill switch armed.
+Outcome: —
+
+#4823 2026-12-19 06:45 UTC — ETH-PERP
+Price: $3,124.60
+Momentum: +2 | Flow: +1 | Structure: +1 | Book: +1 | Basis: 0 | Funding: -1 | Sentiment: +1
+Decision: NO_TRADE
+Reason: Long setup passed the factors but the daily order limit was reached.
+Rules: 12/12 orders today, size $0, kill switch armed.
+Outcome: —
+
+#4824 2026-12-19 07:00 UTC — ETH-PERP
+Price: $3,129.10
+Momentum: +2 | Flow: +2 | Structure: +1 | Book: +1 | Basis: 0 | Funding: 0 | Sentiment: +1
+Decision: LONG
+Reason: Sustained momentum with supporting flow and structure.
+Rules: 1/12 orders today, size $80, kill switch armed.
+Outcome: Position opened within the limits.
+
+#4825 2026-12-19 07:15 UTC — ETH-PERP
+Price: $3,098.45
+Momentum: -2 | Flow: -2 | Structure: -1 | Book: -1 | Basis: 0 | Funding: +1 | Sentiment: -1
+Decision: SHORT
+Reason: Weak momentum with negative flow and no structure to trade against.
+Rules: 1/12 orders today, size $80, kill switch armed.
+Outcome: Position opened within the limits.
