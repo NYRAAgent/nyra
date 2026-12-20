@@ -1,1 +1,581 @@
-Placeholder — to be replaced by the live decision record.
+# NYRA — live decision record, 2026-12-20
+# Preview mode: real market data, simulated capital. No real orders are placed.
+# Every cycle is logged: read, score, decide, enforce, log.
+# Entries follow the decision-log format documented in the README and are
+# numbered sequentially for the day. Times are UTC.
+
+#1 2026-12-20 03:08 UTC — ETH-PERP
+Price: $1,544.70
+Momentum: -2 | Flow: -1 | Structure: 0 | Book: -2 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -1, Structure 0, Book -2, Basis 0, Funding 0, Sentiment +2 — net -3. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#2 2026-12-20 03:09 UTC — ETH-PERP
+Price: $1,539.39
+Momentum: -2 | Flow: -1 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -1, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#3 2026-12-20 03:15 UTC — ETH-PERP
+Price: $1,541.36
+Momentum: -2 | Flow: -2 | Structure: -2 | Book: +2 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -2, Structure -2, Book +2, Basis 0, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#4 2026-12-20 03:30 UTC — ETH-PERP
+Price: $1,543.65
+Momentum: -2 | Flow: -2 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -2, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net -4. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#5 2026-12-20 03:45 UTC — ETH-PERP
+Price: $1,545.14
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#6 2026-12-20 04:00 UTC — ETH-PERP
+Price: $1,547.91
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: -2 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book -2, Basis +1, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#7 2026-12-20 04:15 UTC — ETH-PERP
+Price: $1,546.86
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#8 2026-12-20 04:30 UTC — ETH-PERP
+Price: $1,545.95
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#9 2026-12-20 04:45 UTC — ETH-PERP
+Price: $1,547.28
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#10 2026-12-20 05:00 UTC — ETH-PERP
+Price: $1,544.88
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#11 2026-12-20 05:15 UTC — ETH-PERP
+Price: $1,545.50
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#12 2026-12-20 05:30 UTC — ETH-PERP
+Price: $1,541.45
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#13 2026-12-20 05:45 UTC — ETH-PERP
+Price: $1,544.07
+Momentum: -2 | Flow: -1 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -1, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net -3. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#14 2026-12-20 06:00 UTC — ETH-PERP
+Price: $1,545.68
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: +2 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book +2, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#15 2026-12-20 06:15 UTC — ETH-PERP
+Price: $1,552.01
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#16 2026-12-20 06:30 UTC — ETH-PERP
+Price: $1,553.17
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#17 2026-12-20 06:45 UTC — ETH-PERP
+Price: $1,550.80
+Momentum: +1 | Flow: -2 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow -2, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#18 2026-12-20 07:00 UTC — ETH-PERP
+Price: $1,547.49
+Momentum: 0 | Flow: -2 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow -2, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#19 2026-12-20 07:15 UTC — ETH-PERP
+Price: $1,544.42
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#20 2026-12-20 07:30 UTC — ETH-PERP
+Price: $1,543.70
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#21 2026-12-20 07:45 UTC — ETH-PERP
+Price: $1,550.31
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#22 2026-12-20 08:00 UTC — ETH-PERP
+Price: $1,550.70
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#23 2026-12-20 08:15 UTC — ETH-PERP
+Price: $1,553.58
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: -1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book -1, Basis 0, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#24 2026-12-20 08:30 UTC — ETH-PERP
+Price: $1,550.35
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#25 2026-12-20 08:45 UTC — ETH-PERP
+Price: $1,551.70
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#26 2026-12-20 09:00 UTC — ETH-PERP
+Price: $1,552.35
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#27 2026-12-20 09:15 UTC — ETH-PERP
+Price: $1,547.53
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#28 2026-12-20 09:30 UTC — ETH-PERP
+Price: $1,551.47
+Momentum: +1 | Flow: -2 | Structure: -2 | Book: -2 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow -2, Structure -2, Book -2, Basis +1, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#29 2026-12-20 09:45 UTC — ETH-PERP
+Price: $1,553.03
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: -1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book -1, Basis 0, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#30 2026-12-20 10:00 UTC — ETH-PERP
+Price: $1,549.84
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#31 2026-12-20 10:15 UTC — ETH-PERP
+Price: $1,549.61
+Momentum: 0 | Flow: -1 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow -1, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#32 2026-12-20 10:30 UTC — ETH-PERP
+Price: $1,551.03
+Momentum: 0 | Flow: -1 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow -1, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#33 2026-12-20 10:45 UTC — ETH-PERP
+Price: $1,551.30
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#34 2026-12-20 11:00 UTC — ETH-PERP
+Price: $1,547.19
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#35 2026-12-20 11:15 UTC — ETH-PERP
+Price: $1,547.80
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: -1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book -1, Basis 0, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#36 2026-12-20 11:30 UTC — ETH-PERP
+Price: $1,549.61
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#37 2026-12-20 11:45 UTC — ETH-PERP
+Price: $1,552.99
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis 0, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#38 2026-12-20 12:00 UTC — ETH-PERP
+Price: $1,552.63
+Momentum: 0 | Flow: 0 | Structure: 0 | Book: -1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum 0, Flow 0, Structure 0, Book -1, Basis 0, Funding 0, Sentiment +2 — net +1, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#39 2026-12-20 12:15 UTC — ETH-PERP
+Price: $1,550.88
+Momentum: 0 | Flow: 0 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum 0, Flow 0, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +3, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#40 2026-12-20 12:30 UTC — ETH-PERP
+Price: $1,554.60
+Momentum: 0 | Flow: 0 | Structure: 0 | Book: +1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum 0, Flow 0, Structure 0, Book +1, Basis 0, Funding 0, Sentiment +2 — net +3, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#41 2026-12-20 12:45 UTC — ETH-PERP
+Price: $1,554.66
+Momentum: +1 | Flow: 0 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +1, Flow 0, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#42 2026-12-20 13:00 UTC — ETH-PERP
+Price: $1,554.93
+Momentum: 0 | Flow: 0 | Structure: 0 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum 0, Flow 0, Structure 0, Book +1, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#43 2026-12-20 13:15 UTC — ETH-PERP
+Price: $1,568.00
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +2, Flow 0, Structure 0, Book -1, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 0/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#44 2026-12-20 13:30 UTC — ETH-PERP
+Price: $1,571.56
+Momentum: +2 | Flow: +2 | Structure: +2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +2, Flow +2, Structure +2, Book -1, Basis +1, Funding 0, Sentiment +2 — net +8. Gates clear: 1 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 1/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#45 2026-12-20 13:45 UTC — ETH-PERP
+Price: $1,565.69
+Momentum: +2 | Flow: -1 | Structure: +2 | Book: -2 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow -1, Structure +2, Book -2, Basis +1, Funding 0, Sentiment +2 — net +4. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#46 2026-12-20 14:00 UTC — ETH-PERP
+Price: $1,564.14
+Momentum: +1 | Flow: 0 | Structure: +2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +1, Flow 0, Structure +2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +7. Gates clear: 2 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 2/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#47 2026-12-20 14:15 UTC — ETH-PERP
+Price: $1,539.41
+Momentum: 0 | Flow: -2 | Structure: 0 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow -2, Structure 0, Book +1, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#48 2026-12-20 14:30 UTC — ETH-PERP
+Price: $1,538.43
+Momentum: -1 | Flow: 0 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum -1, Flow 0, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2, under the 5 a call demands. She waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#49 2026-12-20 14:45 UTC — ETH-PERP
+Price: $1,530.66
+Momentum: -1 | Flow: -2 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow -2, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#50 2026-12-20 15:00 UTC — ETH-PERP
+Price: $1,524.01
+Momentum: -2 | Flow: -1 | Structure: -2 | Book: +1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow -1, Structure -2, Book +1, Basis 0, Funding 0, Sentiment +2 — net -2. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#51 2026-12-20 15:15 UTC — ETH-PERP
+Price: $1,527.36
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: +1 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book +1, Basis 0, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#52 2026-12-20 15:30 UTC — ETH-PERP
+Price: $1,530.61
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#53 2026-12-20 15:45 UTC — ETH-PERP
+Price: $1,530.72
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#54 2026-12-20 16:00 UTC — ETH-PERP
+Price: $1,533.94
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#55 2026-12-20 16:15 UTC — ETH-PERP
+Price: $1,538.61
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#56 2026-12-20 16:30 UTC — ETH-PERP
+Price: $1,538.74
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#57 2026-12-20 16:45 UTC — ETH-PERP
+Price: $1,540.82
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#58 2026-12-20 17:00 UTC — ETH-PERP
+Price: $1,543.47
+Momentum: -2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -2, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#59 2026-12-20 17:15 UTC — ETH-PERP
+Price: $1,547.70
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net -1. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#60 2026-12-20 17:30 UTC — ETH-PERP
+Price: $1,550.77
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#61 2026-12-20 17:45 UTC — ETH-PERP
+Price: $1,550.73
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#62 2026-12-20 18:00 UTC — ETH-PERP
+Price: $1,548.04
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#63 2026-12-20 18:15 UTC — ETH-PERP
+Price: $1,545.74
+Momentum: +2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +3. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#64 2026-12-20 18:30 UTC — ETH-PERP
+Price: $1,544.30
+Momentum: +2 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +4. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#65 2026-12-20 18:45 UTC — ETH-PERP
+Price: $1,546.01
+Momentum: +2 | Flow: 0 | Structure: -2 | Book: +2 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow 0, Structure -2, Book +2, Basis 0, Funding 0, Sentiment +2 — net +4. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#66 2026-12-20 19:00 UTC — ETH-PERP
+Price: $1,552.88
+Momentum: +2 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +3. When they argue, she waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#67 2026-12-20 19:15 UTC — ETH-PERP
+Price: $1,552.34
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +2, Flow 0, Structure 0, Book -1, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#68 2026-12-20 19:30 UTC — ETH-PERP
+Price: $1,552.63
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: 0 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +2, Flow 0, Structure 0, Book 0, Basis 0, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#69 2026-12-20 19:45 UTC — ETH-PERP
+Price: $1,553.63
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +2, Flow 0, Structure 0, Book -1, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 2/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#70 2026-12-20 20:00 UTC — ETH-PERP
+Price: $1,555.24
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +2, Flow 0, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +5. Gates clear: 3 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 3/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#71 2026-12-20 20:15 UTC — ETH-PERP
+Price: $1,555.32
+Momentum: +2 | Flow: 0 | Structure: 0 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +2, Flow 0, Structure 0, Book -1, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 3/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#72 2026-12-20 20:30 UTC — ETH-PERP
+Price: $1,553.31
+Momentum: +1 | Flow: 0 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The reading was faint: Momentum +1, Flow 0, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +4, under the 5 a call demands. She waits. No trade.
+Rules: 3/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
