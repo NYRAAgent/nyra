@@ -31,6 +31,34 @@ The validator prints one line per entry and a final count, and exits
 with a non-zero status when any entry is invalid or the file cannot be
 read.
 
+## Expected output
+
+For the sample log, the validator prints:
+
+```text
+#4822 2026-12-19 06:30 UTC — ETH-PERP: OK — NO_TRADE (7 factors scored)
+#4823 2026-12-19 06:45 UTC — ETH-PERP: OK — NO_TRADE (7 factors scored)
+#4824 2026-12-19 07:00 UTC — ETH-PERP: OK — LONG (7 factors scored)
+#4825 2026-12-19 07:15 UTC — ETH-PERP: OK — SHORT (7 factors scored)
+Validated 4 entries: 4 valid, 0 invalid.
+```
+
+The status card prints:
+
+```text
+NYRA — Status
+-------------------------
+Mode:         PAPER
+Balance:      $250.00
+Position:     FLAT
+Orders today: 0 / 12
+Max order:    $80.00
+Kill switch:  ARMED
+Engine:       PAUSED
+-------------------------
+Paper mode: orders are simulated.
+```
+
 ## Scope
 
 These examples cover NYRA's public formats (decision log and status)
