@@ -8,6 +8,14 @@
 
 **Autonomous trading agent.** NYRA reads the market, decides under hard rules, and logs every call.
 
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+</p>
+
 > **Read this first.** NYRA does not trade on a hunch, and it does not hide a trade. Every cycle ends with a written decision. If a decision is not in the log, it did not happen.
 
 > **Preview, stated up front.** NYRA is in preview. She runs the full cycle on live market data, every decision is written to the public record, and no real capital is at risk yet. On Tuesday, December 22, live execution begins with $300 in real capital, under the same rules and the same record. This document describes how she decides, how she is restrained, and how any reader can check her work. It makes no promise of returns.
