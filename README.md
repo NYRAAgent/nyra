@@ -1,3 +1,5 @@
+![NYRA](assets/banner-palette.webp)
+
 <p align="center"><img src="assets/tech-banner.jpg" alt="NYRA — The Tech" width="100%"></p>
 
 # NYRA
