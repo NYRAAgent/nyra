@@ -1,7 +1,5 @@
 ![NYRA](assets/banner-nyra.png)
 
-<p align="center"><img src="assets/nyra-logo.png" width="120" alt="NYRA"></p>
-
 <p align="center"><img src="assets/tech-banner.jpg" alt="NYRA: The Tech" width="100%"></p>
 
 # NYRA
