@@ -313,11 +313,11 @@ Holders decide two things, and a third within limits.
 
 **The destination of the fees.** Holders vote on how the fees are distributed among additional capital for the agent, the protocol treasury (reserve and general expenses), buyback and burn (reduction of the supply), and development and operation (team, infrastructure, audits).
 
-**The share of profits to distribute.** Holders vote on what percentage of net profits is distributed to holders. The suggested initial split is 60 percent to holders and 40 percent retained by the protocol.
+**The share of profits to distribute.** Holders vote on what percentage of net profits is distributed to holders.
 
-**Operational parameters.** Within governance, holders can also adjust operational parameters of the system, under the safeguards below. The hard trading rules are not among them.
+**The limits of governance itself.** The hard rules of the agent are not governance matters, and the risk limits cannot be loosened by a simple vote. Tightening them is possible with a supermajority. No proposal can send funds to a private address, and the decision log of the agent is always public.
 
-Before a proposal, a balance snapshot is taken, so the vote is counted against holdings at a fixed point. After a vote passes, a timelock runs before execution, so nothing changes without a window in which it can be seen coming. The trading limits sit inside the same system: a limit can be tightened by vote, and loosening a limit requires a supermajority. Restraint is the easy direction; exposure is the hard one.
+Before a vote opens, a snapshot of balances is taken, and the weight of each vote is calculated from that snapshot. Tokens bought after the snapshot do not count in that proposal, so a result cannot be bought at the last moment. After a vote passes, a timelock runs before execution, so nothing changes without a window in which it can be seen coming.
 
 ### Who can vote
 
@@ -327,11 +327,11 @@ Holders who stake their tokens receive greater vote weight and a better position
 
 ### How a vote runs
 
-Each proposal is published with what is being decided, the options, the deadline, and the expected impact. The voting period, the minimum quorum, and the approval threshold are defined in the first governance proposals, before the first vote is held.
+A proposal is created by a holder who meets the minimum. A discussion period follows, then the vote, which requires a minimum quorum. After the vote, the timelock runs, and only then is the proposal executed: at first through a multisig, and later automatically by contract. The exact percentages and durations are set before the first vote is held.
 
 ### What holders do not decide
 
-Holders do not vote on the hard trading rules of the agent: the maximum of 12 orders per day, the maximum of $80 per order, and the kill switch are not governance matters. Neither are the strategy or the risk parameters. Governance moves the money and the terms around the agent; it does not reach inside her decisions.
+The kill switch is not a governance matter: it always exists and it is always armed. The hard caps, a maximum of 12 orders per day and a maximum of $80 per order, cannot be loosened by a simple vote. Governance moves the money and the terms around the agent; it does not reach inside her decisions.
 
 ### Transparency
 
