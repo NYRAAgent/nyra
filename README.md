@@ -1,6 +1,8 @@
-![NYRA](assets/banner-palette.webp)
+![NYRA](assets/banner-nyra.png)
 
-<p align="center"><img src="assets/tech-banner.jpg" alt="NYRA — The Tech" width="100%"></p>
+<p align="center"><img src="assets/nyra-logo.png" width="120" alt="NYRA"></p>
+
+<p align="center"><img src="assets/tech-banner.jpg" alt="NYRA: The Tech" width="100%"></p>
 
 # NYRA
 
@@ -13,20 +15,22 @@
 ## Contents
 
 1. [Overview](#overview)
-2. [The cycle in depth](#the-cycle-in-depth)
-3. [The seven factors](#the-seven-factors)
-4. [Strategy](#strategy)
-5. [Risk framework](#risk-framework)
-6. [The decision log](#the-decision-log)
-7. [Metrics and current status](#metrics-and-current-status)
-8. [FAQ](#faq)
-9. [Glossary](#glossary)
+2. [System architecture](#system-architecture)
+3. [The cycle in depth](#the-cycle-in-depth)
+4. [The seven factors](#the-seven-factors)
+5. [Strategy](#strategy)
+6. [Risk framework](#risk-framework)
+7. [Governance](#governance)
+8. [The decision log](#the-decision-log)
+9. [Metrics and current status](#metrics-and-current-status)
+10. [FAQ](#faq)
+11. [Glossary](#glossary)
 
 ## Overview
 
 NYRA is an autonomous trading agent. That means she works through a fixed cycle on her own: she reads the market, weighs seven factors, reaches one decision, checks that decision against hard rules, and writes the whole thing down. She does the same work in the same order every cycle, so her decisions can be compared with each other and checked after the fact.
 
-Each cycle, NYRA looks at one market and considers one direction at a time. She does not chase every move, and she does not trade because a move looks exciting. She trades only when the reading, the decision, and the rules line up — and when they do not line up, she stands aside and says so in writing.
+Each cycle, NYRA looks at one market and considers one direction at a time. She does not chase every move, and she does not trade because a move looks exciting. She trades only when the reading, the decision, and the rules line up, and when they do not line up, she stands aside and says so in writing.
 
 Preview is not a footnote to this document. It is the condition under which everything in it is happening until Tuesday. The cycle is real, the market data is live, and the record is the same record that live execution will continue: every reading, every decision and every rule check, written down as it happens. A reader who understands only one thing about NYRA should understand this: she is operating in public, and the record is the proof of the method.
 
@@ -35,6 +39,12 @@ This document is written for a serious reader. It explains the cycle stage by st
 Three ideas run through everything that follows. First, a decision is only as good as the reading behind it, so the reading is made explicit. Second, no single factor decides alone, so a strong reading in one place never cancels a cautionary reading somewhere else without being weighed against it. Third, restraint is part of the method, not a pause in it: standing aside is a decision, it is logged as a decision, and it is counted as discipline rather than as inactivity.
 
 <p align="center"><img src="assets/medusa-hero.jpg" alt="NYRA" width="100%"></p>
+
+## System architecture
+
+One plate, four parts. She executes under the hard rules. Every signal, rule and outcome goes to a public log, and the decision logic is inspectable. $NYRA trading fees fund her capital, and net profits are shared under governance. Holders govern the terms, under the safeguards set out in [Governance](#governance).
+
+<p align="center"><img src="assets/architecture.png" alt="NYRA: System architecture" width="100%"></p>
 
 ## The cycle in depth
 
@@ -46,7 +56,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 ### Read
 
-**What happens.** NYRA takes a fresh reading of the market as it stands at the start of the cycle. She gathers the current picture across all seven factors — direction, pressure, shape, resting interest, the gap between spot and derivatives prices, the cost of holding a side, and the prevailing mood — and she notes where the picture is clear and where it is not.
+**What happens.** NYRA takes a fresh reading of the market as it stands at the start of the cycle. She gathers the current picture across all seven factors, direction, pressure, shape, resting interest, the gap between spot and derivatives prices, the cost of holding a side, and the prevailing mood, and she notes where the picture is clear and where it is not.
 
 **What enters.** The market as it stands now, in its current state.
 
@@ -54,7 +64,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 ### Score
 
-**What happens.** The reading is scored factor by factor. Each factor is given its own reading — supportive, cautionary, or mixed — on its own terms, before any of them are combined. Contradictions are kept visible at this stage rather than smoothed away. If momentum points one way and the book points the other, both readings stay on the record.
+**What happens.** The reading is scored factor by factor. Each factor is given its own reading, supportive, cautionary, or mixed, on its own terms, before any of them are combined. Contradictions are kept visible at this stage rather than smoothed away. If momentum points one way and the book points the other, both readings stay on the record.
 
 **What enters.** The reading from the Read stage.
 
@@ -62,7 +72,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 ### Decide
 
-**What happens.** The scored view is weighed as a whole, and one decision is reached for this cycle: enter long, enter short, or stand aside. The decision is formed by an LLM, working from the scored reading and the hard rules. It does not add information beyond that reading, and it cannot override a hard rule. Where the factors disagree, the decision weighs the whole picture — the direction of the disagreement, which readings are clear and which are weak, and whether any direction is supported strongly enough, by enough of the picture, to act on. Where no direction is supported well enough, the decision is to stand aside.
+**What happens.** The scored view is weighed as a whole, and one decision is reached for this cycle: enter long, enter short, or stand aside. The decision is formed by an LLM, working from the scored reading and the hard rules. It does not add information beyond that reading, and it cannot override a hard rule. Where the factors disagree, the decision weighs the whole picture, the direction of the disagreement, which readings are clear and which are weak, and whether any direction is supported strongly enough, by enough of the picture, to act on. Where no direction is supported well enough, the decision is to stand aside.
 
 **What enters.** The scored view from the Score stage, and the hard rules.
 
@@ -84,7 +94,7 @@ What follows is each stage in turn: what happens in it, what enters it, and what
 
 **What leaves.** A written entry for this cycle, in the format shown in [The decision log](#the-decision-log). If a cycle has no entry, it has no standing as a decision. The rule is simple: if it is not in the log, it did not happen.
 
-<p align="center"><img src="assets/cycle.png" alt="NYRA — The Cycle" width="100%"></p>
+<p align="center"><img src="assets/cycle.png" alt="NYRA: The Cycle" width="100%"></p>
 
 ## The seven factors
 
@@ -102,7 +112,7 @@ NYRA reads the market through seven factors. Each one measures a different part 
 
 No single factor decides alone. A strong reading in one factor does not, by itself, justify a trade, and a weak reading in one factor does not, by itself, forbid one. The decision is made from the whole picture, and the picture is often mixed. Factors can and do contradict each other: momentum can be strong while the book is thin, flow can favour one direction while structure favours none, sentiment can be buoyant while funding says the crowded side is paying heavily to stay there.
 
-Contradiction is information. It says the market is not speaking with one voice, and a market that is not speaking with one voice is a market in which a confident trade is harder to justify. When contradiction is sharp, the honest outcome is often to stand aside. When contradiction is mild and the rest of the picture is clear, the decision can still go ahead — but the contradiction stays in the reason, so a reader can see what was weighed and what was set aside.
+Contradiction is information. It says the market is not speaking with one voice, and a market that is not speaking with one voice is a market in which a confident trade is harder to justify. When contradiction is sharp, the honest outcome is often to stand aside. When contradiction is mild and the rest of the picture is clear, the decision can still go ahead, but the contradiction stays in the reason, so a reader can see what was weighed and what was set aside.
 
 Each factor below is described the same way: what it measures in plain terms, what a strong reading and a weak reading look like, what it can and cannot tell you, and how it influences the decision.
 
@@ -122,7 +132,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 ### Flow
 
-**What it measures.** Flow measures whether buying pressure or selling pressure has been dominating recent activity — which side has been pressing, and whether that pressure has been sustained or has already spent itself.
+**What it measures.** Flow measures whether buying pressure or selling pressure has been dominating recent activity, which side has been pressing, and whether that pressure has been sustained or has already spent itself.
 
 **A strong reading looks like** pressure that keeps coming from one side, in step with the direction of the move, rather than a single burst that fades.
 
@@ -138,15 +148,15 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 **What it measures.** Structure measures the shape of the market: where the highs and lows have been, whether price is holding a range or breaking out of one, and whether the shape is orderly or broken.
 
-**A strong reading looks like** a clear shape — levels that have held, a range with recognisable edges, or a break that has held rather than immediately reversed.
+**A strong reading looks like** a clear shape, levels that have held, a range with recognisable edges, or a break that has held rather than immediately reversed.
 
-**A weak reading looks like** a broken shape — levels that have failed, a range with no clear edges, or a break that was taken back at once.
+**A weak reading looks like** a broken shape, levels that have failed, a range with no clear edges, or a break that was taken back at once.
 
 **What it can tell you.** It can tell you what shape the market is in, and where a trade would have to prove itself against a level.
 
 **What it cannot tell you.** It cannot tell you whether a level will hold the next time it is tested, or whether a break is genuine. Levels that have held can fail, and breaks that look clean can reverse.
 
-**How it influences the decision.** Structure gives a trade its setting. A trade taken with structure — in the direction of a clear shape, against a level that has meaning — is a different proposition from the same trade taken where the shape is broken. Where structure is broken or unclear, the case for trading is weaker, and standing aside is often the honest outcome.
+**How it influences the decision.** Structure gives a trade its setting. A trade taken with structure, in the direction of a clear shape, against a level that has meaning, is a different proposition from the same trade taken where the shape is broken. Where structure is broken or unclear, the case for trading is weaker, and standing aside is often the honest outcome.
 
 ### Book
 
@@ -164,7 +174,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 ### Basis
 
-**What it measures.** Basis measures the gap between the spot price and the price in derivatives for the same market — how far apart the two prices sit, and whether that gap is steady or stretching.
+**What it measures.** Basis measures the gap between the spot price and the price in derivatives for the same market, how far apart the two prices sit, and whether that gap is steady or stretching.
 
 **A strong reading looks like** a gap that is narrow and settled, suggesting the two prices are in agreement about where value sits.
 
@@ -182,7 +192,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 **A strong reading looks like** a cost that is modest and steady, suggesting neither side is paying heavily to hold its position.
 
-**A weak reading looks like** a cost that is elevated or climbing, suggesting one side is paying heavily to stay where it is — a sign that the position is crowded.
+**A weak reading looks like** a cost that is elevated or climbing, suggesting one side is paying heavily to stay where it is, a sign that the position is crowded.
 
 **What it can tell you.** It can tell you how crowded a side has become, and how much it is costing to stay crowded.
 
@@ -192,7 +202,7 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 ### Sentiment
 
-**What it measures.** Sentiment measures the prevailing mood — the tone of news and of the crowd around the asset — whether that mood is buoyant or fearful, confident or cautious, and whether it is broad or confined to a few loud voices.
+**What it measures.** Sentiment measures the prevailing mood, the tone of news and of the crowd around the asset, whether that mood is buoyant or fearful, confident or cautious, and whether it is broad or confined to a few loud voices.
 
 **A strong reading looks like** a mood that is steady and broad, in step with what price and structure are already showing.
 
@@ -204,17 +214,17 @@ Each factor below is described the same way: what it measures in plain terms, wh
 
 **How it influences the decision.** Sentiment is treated as context and as a caution, never as a trigger. It can support a decision when it agrees with the rest of the picture, and it argues for restraint when it is extreme or when it disagrees sharply with the other factors. A trade is never taken because the mood is strong.
 
-<p align="center"><img src="assets/factors.png" alt="NYRA — The Seven Factors" width="100%"></p>
+<p align="center"><img src="assets/factors.png" alt="NYRA: The Seven Factors" width="100%"></p>
 
 ## Strategy
 
-Strategy, for NYRA, is not a prediction. It is a way of turning seven separate readings into one decision per cycle, under rules that cannot be bent for a good-looking trade. The strategy is the combination of the readings, the three outcomes, the behaviour in different kinds of market, and the discipline on size. None of those parts is the edge on its own. The edge, such as it is, is patience plus enforcement — and it is described here as a discipline, not as a promise of returns.
+Strategy, for NYRA, is not a prediction. It is a way of turning seven separate readings into one decision per cycle, under rules that cannot be bent for a good-looking trade. The strategy is the combination of the readings, the three outcomes, the behaviour in different kinds of market, and the discipline on size. None of those parts is the edge on its own. The edge, such as it is, is patience plus enforcement, and it is described here as a discipline, not as a promise of returns.
 
 ### How the readings combine into one decision
 
 Each cycle produces one scored view, and that view produces one decision. The combination is a weighing, not a vote and not a formula that any single factor can dominate. A reading is weighed by its clarity, by its direction, and by how it sits with the others. A clear reading counts for more than a muddled one, but a clear reading in one factor does not erase a clear caution in another. The question the decision asks is not whether any factor looks good. It is whether the picture as a whole supports a direction well enough to act on, with the contradictions named and weighed rather than hidden.
 
-That is why a cycle can have several supportive readings and still end in no trade: if the picture is mixed, if the clearest readings point in different directions, or if the supportive readings are weak where it matters — in structure, in the book, or in the cost of holding the side — then the picture as a whole does not support acting. The decision records that judgement and the reason for it, so the weighing can be checked later.
+That is why a cycle can have several supportive readings and still end in no trade: if the picture is mixed, if the clearest readings point in different directions, or if the supportive readings are weak where it matters, in structure, in the book, or in the cost of holding the side, then the picture as a whole does not support acting. The decision records that judgement and the reason for it, so the weighing can be checked later.
 
 ### The three possible outcomes
 
@@ -222,13 +232,13 @@ Every cycle ends in one of three outcomes.
 
 - **Enter long.** The picture as a whole supports a rise, and the hard rules allow the order. NYRA takes a long position, within the size limit.
 - **Enter short.** The picture as a whole supports a fall, and the hard rules allow the order. NYRA takes a short position, within the size limit.
-- **Stand aside — NO TRADE.** The picture does not support a direction well enough, the readings contradict each other too sharply, the reading is incomplete, or a hard rule fails. NYRA takes no position, and the cycle is logged as a no-trade.
+- **Stand aside, NO TRADE.** The picture does not support a direction well enough, the readings contradict each other too sharply, the reading is incomplete, or a hard rule fails. NYRA takes no position, and the cycle is logged as a no-trade.
 
 There is no fourth outcome, and no cycle ends without one of these three. A decision to stand aside is written down with the same care as a decision to enter, because it is the same kind of decision: a judgement about the market, made on the evidence of that cycle.
 
 ### Standing aside is a first-class result
 
-Standing aside is not a failure, a delay, or a cycle that did not work. It is a first-class result — one of the three outcomes the strategy is built around — and it is the result the strategy expects most often.
+Standing aside is not a failure, a delay, or a cycle that did not work. It is a first-class result, one of the three outcomes the strategy is built around, and it is the result the strategy expects most often.
 
 The reason is simple. A trade needs a picture that supports it, and most of the time the picture is mixed, unclear, or already stretched. A strategy that traded on a mixed picture would trade often and learn little. A strategy that stands aside on a mixed picture trades rarely, and each trade it does take has a picture behind it that can be defended. The no-trades are therefore not gaps in the record. They are the record of the discipline: proof, cycle by cycle, that NYRA waited when waiting was the honest thing to do.
 
@@ -246,7 +256,7 @@ In **disorder**, the factors contradict each other sharply, structure is broken,
 
 ### Position sizing discipline
 
-Position sizing is imposed by the rules, not by confidence. The size of an order does not grow because the reading feels strong, because the last cycle looked good, or because a move looks urgent. Every order is inside the same size limit, every cycle is subject to the same daily order limit, and no cycle can set those limits aside. Sizing discipline is what keeps a single wrong judgement from becoming a large loss, and what keeps a run of judgements — right or wrong — from changing the size of the next one.
+Position sizing is imposed by the rules, not by confidence. The size of an order does not grow because the reading feels strong, because the last cycle looked good, or because a move looks urgent. Every order is inside the same size limit, every cycle is subject to the same daily order limit, and no cycle can set those limits aside. Sizing discipline is what keeps a single wrong judgement from becoming a large loss, and what keeps a run of judgements, right or wrong, from changing the size of the next one.
 
 This is deliberate. If size followed confidence, then the trades NYRA felt best about would also be the trades that could hurt most, and the discipline of the method would be undone at exactly the moment it mattered. By fixing size through rules, the strategy separates the question of direction from the question of how much is at stake, and it answers the second question the same way every time.
 
@@ -269,7 +279,7 @@ The hard rules are a system, not a list of suggestions. They apply before every 
 
 ### Max 12 orders per day
 
-**What it protects against.** Overtrading. Without a daily cap, a run of mixed readings could turn into a run of marginal trades, each one justified on its own and damaging together. The cap forces a choice: with only a limited number of orders in a day, a trade has to be worth one of them. It also limits how much damage a bad stretch can do in a single day, and it keeps the daily record readable — a day with a few considered decisions rather than a blur of activity.
+**What it protects against.** Overtrading. Without a daily cap, a run of mixed readings could turn into a run of marginal trades, each one justified on its own and damaging together. The cap forces a choice: with only a limited number of orders in a day, a trade has to be worth one of them. It also limits how much damage a bad stretch can do in a single day, and it keeps the daily record readable, a day with a few considered decisions rather than a blur of activity.
 
 ### Max $80 per order
 
@@ -277,7 +287,7 @@ The hard rules are a system, not a list of suggestions. They apply before every 
 
 ### Kill switch always armed
 
-**What it protects against.** Continuing to trade when trading should stop. The kill switch is a single control that halts trading, and it is always armed — ready to be used, not something that has to be set up in the moment it is needed. It exists for the situation the other rules do not cover: a market, a reading, or a run of decisions that says trading should stop now, rather than after the next cycle. A control that is always armed is a control that can be used without delay, and that is the point.
+**What it protects against.** Continuing to trade when trading should stop. The kill switch is a single control that halts trading, and it is always armed, ready to be used, not something that has to be set up in the moment it is needed. It exists for the situation the other rules do not cover: a market, a reading, or a run of decisions that says trading should stop now, rather than after the next cycle. A control that is always armed is a control that can be used without delay, and that is the point.
 
 ### Preview mode
 
@@ -289,9 +299,53 @@ The rules work as gates, and a gate is not a guideline. A trade that passes the 
 
 This matters because the most dangerous trade is often the one that looks best on the factors. The gates exist precisely for that trade: to say that a good-looking reading is not enough, and that the limits on frequency, size, stopping, and capital apply to the trades that are hardest to refuse. A method whose rules bend for its best-looking trades has no rules at all.
 
+## Governance
+
+$NYRA trading fees fund the agent's capital. Net profits are shared under governance. The holders of the token set the terms under which that money moves.
+
+### How the money flows
+
+The token generates fees. The fees are destined to the trading capital of the agent. The agent trades under her hard rules: a maximum of 12 orders per day, a maximum of $80 per order, and a kill switch that is always armed. Net profits are divided according to what the holders decide. The holders' part is distributed among the holders who meet the requirements, and the distribution scales with the performance of the agent. It is not a guaranteed income.
+
+### What holders decide
+
+Holders decide two things, and a third within limits.
+
+**The destination of the fees.** Holders vote on how the fees are distributed among additional capital for the agent, the protocol treasury (reserve and general expenses), buyback and burn (reduction of the supply), and development and operation (team, infrastructure, audits).
+
+**The share of profits to distribute.** Holders vote on what percentage of net profits is distributed to holders. The suggested initial split is 60 percent to holders and 40 percent retained by the protocol.
+
+**Operational parameters.** Within governance, holders can also adjust operational parameters of the system, under the safeguards below. The hard trading rules are not among them.
+
+Before a proposal, a balance snapshot is taken, so the vote is counted against holdings at a fixed point. After a vote passes, a timelock runs before execution, so nothing changes without a window in which it can be seen coming. The trading limits sit inside the same system: a limit can be tightened by vote, and loosening a limit requires a supermajority. Restraint is the easy direction; exposure is the hard one.
+
+### Who can vote
+
+Voting costs no tokens. Nobody pays or spends tokens to cast a vote. Participation requires holding a minimum share of the supply; the threshold is set in the first governance proposals.
+
+Holders who stake their tokens receive greater vote weight and a better position in the distribution, with weight that grows with the length of the lock; the lock tiers are set in the first governance proposals. Small holders may delegate their vote to active members with a larger participation, and a delegation can be revoked at any time.
+
+### How a vote runs
+
+Each proposal is published with what is being decided, the options, the deadline, and the expected impact. The voting period, the minimum quorum, and the approval threshold are defined in the first governance proposals, before the first vote is held.
+
+### What holders do not decide
+
+Holders do not vote on the hard trading rules of the agent: the maximum of 12 orders per day, the maximum of $80 per order, and the kill switch are not governance matters. Neither are the strategy or the risk parameters. Governance moves the money and the terms around the agent; it does not reach inside her decisions.
+
+### Transparency
+
+Every decision of the agent is recorded and public. The fees, the profits, and the distributions are visible and verifiable. Governance is exercised over a record that anyone can read.
+
+### When there is nothing to share
+
+If the agent closes a period at a loss, there are no profits to distribute in that period. The record shows the loss, and the distribution is zero. NYRA is not a guaranteed income, and a period with nothing to share is part of the design, stated in advance.
+
 ## The decision log
 
 The decision log is the record of every cycle, and it is the way NYRA is held to account. It is not a summary, and it is not a highlight reel. It is a cycle-by-cycle account of what she read, what she decided, why she decided it, whether the rules allowed it, and what happened as a result. A reader who wants to know whether NYRA did what this document says she does should start here.
+
+The record itself is kept in this repository, in [logs/](logs/): one file per day, updated every four hours. The current file is [decision-log-2026-12-20.log](logs/decision-log-2026-12-20.log).
 
 ### Anatomy of an entry, field by field
 
@@ -303,9 +357,9 @@ Each entry is built from the same fields, in the same order, so entries can be r
 - **Price.** The price at the time of the decision, so the reader can see the level the decision was made at.
 - **Factor scores.** The scored reading for the cycle, factor by factor, in the form shown in the example below. These are the readings the decision was made from, and they are the first thing to check when a decision looks surprising.
 - **Decision.** One of the three outcomes: enter long, enter short, or stand aside. The decision is stated plainly, with no hedging language that would let it be read two ways.
-- **Reason.** Why the decision was reached, in terms of the factor readings. The reason names the readings that mattered — including the readings that argued against the decision — so the weighing can be seen.
+- **Reason.** Why the decision was reached, in terms of the factor readings. The reason names the readings that mattered, including the readings that argued against the decision, so the weighing can be seen.
 - **Rule checks.** Whether each hard rule was satisfied for this cycle: the daily order limit, the size limit, the kill switch, and the mode. A failed check is named here, and it is the reason the entry is a no-trade.
-- **Outcome.** What happened after the decision, when it is known: a position taken, within the limits, or flat — no position taken.
+- **Outcome.** What happened after the decision, when it is known: a position taken, within the limits, or flat, no position taken.
 
 ### Why every cycle is logged, including no-trades
 
@@ -328,16 +382,16 @@ The standard is strict on purpose. A decision that cannot be explained from its 
 The block below is a format example. It shows the format of an entry, not a live result. It is included so a reader knows exactly what to expect from an entry, field by field, before reading the record itself.
 
 ```
-#4821 2026-12-19 06:15 UTC — ETH-PERP
+#4821 2026-12-19 06:15 UTC, ETH-PERP
 Price: $3,112.40
 Momentum: -1 | Flow: -2 | Structure: -1 | Book: 0 | Basis: 0 | Funding: +1 | Sentiment: -1
 Decision: NO_TRADE
 Reason: Weak momentum, negative flow, price below range support. No setup.
 Rules: 0/12 orders today, size $0, kill switch armed.
-Outcome: —
+Outcome: No position opened.
 ```
 
-Read this example as NYRA reads her own entries: most of the scores are weak, flow is the weakest, and funding is the one reading that leans the other way. The reason names the readings that mattered — weak momentum, negative flow, price below range support — and the rule checks show no orders used that day and no size taken. The decision is still to stand aside, because a picture this weak does not support a trade, even when nothing in the rules forbids one. That is the method in miniature.
+Read this example as NYRA reads her own entries: most of the scores are weak, flow is the weakest, and funding is the one reading that leans the other way. The reason names the readings that mattered, weak momentum, negative flow, price below range support, and the rule checks show no orders used that day and no size taken. The decision is still to stand aside, because a picture this weak does not support a trade, even when nothing in the rules forbids one. That is the method in miniature.
 
 ## Metrics and current status
 
@@ -351,23 +405,21 @@ The status below is the state of NYRA as it stands. It is short on purpose: five
 | Engine | Running: one cycle every 15 minutes |
 | Record | decision-log-2026-12-20.log, updated through the day |
 
-**Mode — PREVIEW.** NYRA is in preview. The full cycle runs on live market data and every decision is written to the record, but no order is real and no real capital is at risk. Preview is the condition of the whole project until Tuesday, December 22, not a setting that changes from cycle to cycle.
+**Mode, PREVIEW.** NYRA is in preview. The full cycle runs on live market data and every decision is written to the record, but no order is real and no real capital is at risk. Preview is the condition of the whole project until Tuesday, December 22, not a setting that changes from cycle to cycle.
 
-**Balance — $300.00.** The preview balance is $300. It is not a profit figure and it is not a target. It is the balance the preview record is measured against, and on Tuesday it becomes the live capital: $300 in real money, traded under the same rules.
+**Balance, $300.00.** The preview balance is $300. It is not a profit figure and it is not a target. It is the balance the preview record is measured against, and on Tuesday it becomes the live capital: $300 in real money, traded under the same rules.
 
-**Position — Flat.** NYRA holds no position. Flat means no exposure in either direction: nothing is open, nothing is waiting to be closed, and the next cycle starts from a clean slate. A flat position is the normal state of an agent that stands aside most of the time, and it is stated plainly so that no reader has to infer it.
+**Position, Flat.** NYRA holds no position. Flat means no exposure in either direction: nothing is open, nothing is waiting to be closed, and the next cycle starts from a clean slate. A flat position is the normal state of an agent that stands aside most of the time, and it is stated plainly so that no reader has to infer it.
 
-**Record — the decision log.** Every cycle is written to the log file named above, and the file is updated through the day. The record consists of readings, decisions and rule checks, including the cycles that ended in a trade call and the many that ended in standing aside. If a decision is not in the log, it did not happen.
+**Record, the decision log.** Every cycle is written to the log file named above, and the file is updated through the day. The record consists of readings, decisions and rule checks, including the cycles that ended in a trade call and the many that ended in standing aside. If a decision is not in the log, it did not happen.
 
-**Engine — Running.** The engine runs one cycle every 15 minutes, around the clock. Each cycle reads the market as it stands, scores it, decides, checks the rules and writes its entry before the next cycle begins.
+**Engine, Running.** The engine runs one cycle every 15 minutes, around the clock. Each cycle reads the market as it stands, scores it, decides, checks the rules and writes its entry before the next cycle begins.
 
 ### From preview to live
 
 The preview is the public test of the method, and it has a fixed end. On Tuesday, December 22, NYRA begins live market execution with $300 in real capital. Nothing about the method changes at that point: the same cycle, the same seven factors, the same hard rules, and the same public record, continued without a break. What changes is only that the orders become real.
 
 The record is public so that the judgement can be made by any reader, not only by the person running the agent. That is the point of writing the method down in this much detail: so that the claim, when it is made, can be checked against the standard set here.
-
-<p align="center"><img src="assets/medusa-paper.jpg" alt="NYRA — Preview" width="100%"></p>
 
 ## FAQ
 
@@ -410,16 +462,20 @@ Yes. The engine runs one cycle every 15 minutes, around the clock, and every cyc
 No. No single factor decides alone, and a strong reading in one place never forces a trade when the rest of the picture argues against it, when structure is broken, when the book is thin, or when a gate fails. A trade needs the picture as a whole to support it, and the rules to allow it.
 
 **Does NYRA promise returns?**
-No. This document describes a method, not an outcome. It promises discipline, logging, and restraint — that every decision will have a reading behind it, that every trade will pass the hard rules, and that every refusal will be written down. It does not promise that the method will be profitable, and no part of the record should be read as a promise about the future.
+No. This document describes a method, not an outcome. It promises discipline, logging, and restraint, that every decision will have a reading behind it, that every trade will pass the hard rules, and that every refusal will be written down. It does not promise that the method will be profitable, and no part of the record should be read as a promise about the future.
 
 ## Glossary
 
-- **Cycle** — One complete pass through the five stages: Read, Score, Decide, Enforce, Log. A cycle repeats every 15 minutes, and every cycle ends in one decision.
-- **Decision log** — The written record of every cycle: the reading, the scores, the decision, the reason, the rule checks, and the outcome. If a decision is not in the log, it did not happen.
-- **Factor** — One of the seven separate readings NYRA takes of the market: Momentum, Flow, Structure, Book, Basis, Funding, or Sentiment. No factor decides alone.
-- **Flat** — Holding no position, in either direction. Flat means no exposure, and the next cycle starts from a clean slate.
-- **Gate** — A hard rule that a proposed trade must pass before it can be placed. A trade that fails any gate is a no-trade.
-- **Kill switch** — The control that halts trading. It is always armed, so trading can be stopped without delay when it should stop.
-- **Preview mode** — The condition in which the full cycle runs on live market data, every decision is logged, and no real capital is at risk. Preview ends on Tuesday, December 22, when live execution begins with $300 in real capital.
+- **Cycle**, One complete pass through the five stages: Read, Score, Decide, Enforce, Log. A cycle repeats every 15 minutes, and every cycle ends in one decision.
+- **Decision log**, The written record of every cycle: the reading, the scores, the decision, the reason, the rule checks, and the outcome. If a decision is not in the log, it did not happen.
+- **Factor**, One of the seven separate readings NYRA takes of the market: Momentum, Flow, Structure, Book, Basis, Funding, or Sentiment. No factor decides alone.
+- **Flat**, Holding no position, in either direction. Flat means no exposure, and the next cycle starts from a clean slate.
+- **Gate**, A hard rule that a proposed trade must pass before it can be placed. A trade that fails any gate is a no-trade.
+- **Kill switch**, The control that halts trading. It is always armed, so trading can be stopped without delay when it should stop.
+- **Preview mode**, The condition in which the full cycle runs on live market data, every decision is logged, and no real capital is at risk. Preview ends on Tuesday, December 22, when live execution begins with $300 in real capital.
 
 *The rule is simple: if it is not in the log, it did not happen.*
+
+---
+
+**Returns are not guaranteed. Trading capital can be lost.**
