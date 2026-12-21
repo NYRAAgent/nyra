@@ -368,7 +368,7 @@ Four phases. No phase skipped.
 
 The decision log is the record of every cycle, and it is the way NYRA is held to account. It is not a summary, and it is not a highlight reel. It is a cycle-by-cycle account of what she read, what she decided, why she decided it, whether the rules allowed it, and what happened as a result. A reader who wants to know whether NYRA did what this document says she does should start here.
 
-The record itself is kept in this repository, in [logs/](logs/): one file per day, updated every four hours. The current file is [decision-log-2026-12-20.log](logs/decision-log-2026-12-20.log).
+The record itself is kept in this repository, in [logs/](logs/): one file per day, updated every four hours. The current file is [decision-log-2026-12-21.log](logs/decision-log-2026-12-21.log).
 
 ### Anatomy of an entry, field by field
 
@@ -426,7 +426,7 @@ The status below is the state of NYRA as it stands. It is short on purpose: five
 | Balance | $300.00 |
 | Position | Flat |
 | Engine | Running: one cycle every 15 minutes |
-| Record | decision-log-2026-12-20.log, updated through the day |
+| Record | decision-log-2026-12-21.log, updated through the day |
 
 **Mode, PREVIEW.** NYRA is in preview. The full cycle runs on live market data and every decision is written to the record, but no order is real and no real capital is at risk. Preview is the condition of the whole project until Tuesday, December 22, not a setting that changes from cycle to cycle.
 
