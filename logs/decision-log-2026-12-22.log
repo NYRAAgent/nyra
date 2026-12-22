@@ -1,0 +1,101 @@
+# NYRA — live decision record, 2026-12-22
+# Preview mode: real market data, simulated capital. No real orders are placed.
+# Every cycle is logged: read, score, decide, enforce, log.
+# Entries follow the decision-log format documented in the README and are
+# numbered sequentially for the day. Times are UTC.
+
+#1 2026-12-22 00:00 UTC — ETH-PERP
+Price: $1,487.11
+Momentum: +2 | Flow: +1 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +2, Flow +1, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +5. Gates clear: 1 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 1/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#2 2026-12-22 00:15 UTC — ETH-PERP
+Price: $1,483.49
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +3. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#3 2026-12-22 00:30 UTC — ETH-PERP
+Price: $1,487.31
+Momentum: +2 | Flow: 0 | Structure: -2 | Book: +2 | Basis: 0 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +2, Flow 0, Structure -2, Book +2, Basis 0, Funding 0, Sentiment +2 — net +4. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#4 2026-12-22 00:45 UTC — ETH-PERP
+Price: $1,487.25
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +2. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#5 2026-12-22 01:00 UTC — ETH-PERP
+Price: $1,484.54
+Momentum: +1 | Flow: 0 | Structure: -2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum +1, Flow 0, Structure -2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +3. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#6 2026-12-22 01:15 UTC — ETH-PERP
+Price: $1,481.05
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book -1, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#7 2026-12-22 01:30 UTC — ETH-PERP
+Price: $1,479.00
+Momentum: 0 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum 0, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net +1. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#8 2026-12-22 01:45 UTC — ETH-PERP
+Price: $1,479.34
+Momentum: -1 | Flow: 0 | Structure: -2 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: NO TRADE
+Reason: The senses argued: Momentum -1, Flow 0, Structure -2, Book 0, Basis +1, Funding 0, Sentiment +2 — net 0. When they argue, she waits. No trade.
+Rules: 1/12 orders today, max $80 per order, kill switch armed.
+Outcome: No position opened.
+
+#9 2026-12-22 02:00 UTC — ETH-PERP
+Price: $1,488.05
+Momentum: 0 | Flow: +2 | Structure: 0 | Book: 0 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum 0, Flow +2, Structure 0, Book 0, Basis +1, Funding 0, Sentiment +2 — net +5. Gates clear: 2 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 2/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#10 2026-12-22 02:15 UTC — ETH-PERP
+Price: $1,486.86
+Momentum: 0 | Flow: +2 | Structure: 0 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum 0, Flow +2, Structure 0, Book +1, Basis +1, Funding 0, Sentiment +2 — net +6. Gates clear: 3 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 3/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#11 2026-12-22 02:30 UTC — ETH-PERP
+Price: $1,495.48
+Momentum: +1 | Flow: 0 | Structure: 0 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +1, Flow 0, Structure 0, Book +1, Basis +1, Funding 0, Sentiment +2 — net +5. Gates clear: 4 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 4/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+
+#12 2026-12-22 02:45 UTC — ETH-PERP
+Price: $1,505.02
+Momentum: +2 | Flow: +2 | Structure: +2 | Book: +1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +2, Flow +2, Structure +2, Book +1, Basis +1, Funding 0, Sentiment +2 — net +10. Gates clear: 5 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 5/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
